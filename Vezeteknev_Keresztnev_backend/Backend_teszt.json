@@ -1,0 +1,45 @@
+{
+  "info": {
+    "name": "Backend teszt",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Bolygok lekerdezese",
+      "request": { "method": "GET", "url": "http://localhost:3000/api/bolygok" }
+    },
+    {
+      "name": "Tipusok lekerdezese",
+      "request": { "method": "GET", "url": "http://localhost:3000/api/tipusok" }
+    },
+    {
+      "name": "Uj bolygo felvetele",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"neve\": \"Teszt bolygo\",\n  \"tipus_id\": 1,\n  \"tomeg\": 0.1,\n  \"egyenlitori_sugar\": 0.5,\n  \"holdak_szama\": 0,\n  \"nap_tavolsag\": 10,\n  \"fold_tavolsag\": 9,\n  \"leiras\": \"Egy teszt bolygo.\"\n}"
+        },
+        "url": "http://localhost:3000/api/ujbolygo"
+      }
+    },
+    {
+      "name": "Uj bolygo nev nelkul (400)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"tipus_id\": 1,\n  \"tomeg\": 0.1\n}" },
+        "url": "http://localhost:3000/api/ujbolygo"
+      }
+    },
+    {
+      "name": "Bolygo torlese",
+      "request": { "method": "DELETE", "url": "http://localhost:3000/api/torles/10" }
+    },
+    {
+      "name": "Nem letezo bolygo torlese (404)",
+      "request": { "method": "DELETE", "url": "http://localhost:3000/api/torles/999" }
+    }
+  ]
+}

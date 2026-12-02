@@ -11,7 +11,7 @@ const db = mysql.createConnection({
   host: 'localhost',
   user: 'root',
   password: '',
-  port: 3307,
+  port: 3306,
   database: 'naprendszer'
 });
 

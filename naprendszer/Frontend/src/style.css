@@ -1,0 +1,79 @@
+.start {
+    background-image: url('/img/solar-system.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+}
+.start h1 {
+    color: aliceblue;
+    background-color: rgba(136, 178, 194, 0.2);
+    text-align: left;
+    padding: 10px;
+}
+@media (min-width: 768px) {
+    .start {
+        min-height: calc(100vh - 4rem);
+    }
+}
+
+.start .btn {
+    width: 14rem;
+}
+
+.start .row {
+    margin-top: 60vh;
+    padding: 10px;
+}
+
+@media (max-width: 575px) {
+    .start .row .col-12 {
+        margin: 2vh 0;
+    }
+    .start .row {
+        margin-top: 35vh;
+    }
+    .start .row .btn {
+        min-width: 15rem;
+        font-size: 1rem;
+    }
+}
+
+.start .row .btn {
+    min-width: calc(100% - 4rem);
+    font-size: 1.7vw;
+}
+@media (max-width: 767px) {
+    .start .row .btn {
+        font-size: 1rem;
+    }
+}
+
+.container {
+    background-color: rgb(164, 190, 219);
+    min-height: 100vh;
+}
+
+.card-text {
+    text-align: justify;
+}
+
+.card-img-bottom {
+    max-height: 40vh;
+    width: auto;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+/* ---- Az új szelektorok az állomány végén ---- */
+
+/* aktív menüpont: rgb(100,100,160), félkövér */
+.container nav.navbar ul.navbar-nav li.nav-item a.nav-link.active {
+    color: rgb(100, 100, 160);
+    font-weight: bold;
+}
+
+/* a kártyák címe ugyanolyan színű, mint az aktív menüpont */
+.card-header {
+    color: rgb(100, 100, 160);
+}
